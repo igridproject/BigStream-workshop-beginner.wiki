@@ -8,8 +8,6 @@
 ## Tools & Utility
 * BigStream Console :: [Download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
 * PostMan :: https://www.getpostman.com/apps
-* Putty :: https://www.putty.org
-* R :: https://www.r-project.org/
 
 ## Resource URL
 * Presentation :: [TBA]
