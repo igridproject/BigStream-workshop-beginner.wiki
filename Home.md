@@ -11,7 +11,8 @@
 * Virtual Box :: https://www.virtualbox.org/wiki/Downloads
 
 ## Resource URL
-* Presentation :: [TBA]
+* Presentation :: [PDF](http://igridproject.info/owncloud/index.php/s/Xoq97d25daAYMgr)
+* Installation :: [MECAs version](http://igridproject.info/owncloud/index.php/s/30cTk59t0DMjYyW) | [Localhost version](http://igridproject.info/owncloud/index.php/s/2TvIr7I7kVAJSjv) | [Box (VM version)](http://igridproject.info/owncloud/index.php/s/jVolZsPzm3EJ4lZ)
 * Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * Access Control Guide :: [Read](https://docs.google.com/document/d/1beymfq19WWlyINL2KG4eVyihDY5oxocC0aN4PYdPxXk/edit?usp=sharing)
 * DashBoard :: http://freeboard.igridproject.info
