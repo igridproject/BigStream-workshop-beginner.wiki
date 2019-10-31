@@ -11,9 +11,6 @@
 * Virtual Box :: https://www.virtualbox.org/wiki/Downloads
 
 ## Resource URL
-* Presentation :: [PDF](http://igridproject.info/owncloud/index.php/s/Xoq97d25daAYMgr)
-* Installation :: [Box(VM version)](http://igridproject.info/owncloud/index.php/s/jVolZsPzm3EJ4lZ)
-* Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * Access Control Guide :: [Read](https://docs.google.com/document/d/1beymfq19WWlyINL2KG4eVyihDY5oxocC0aN4PYdPxXk/edit?usp=sharing)
 * DashBoard :: http://freeboard.igridproject.info
 * Line Notify :: https://notify-bot.line.me/th/
