@@ -4,15 +4,3 @@
 * [BigStream Wiki](https://github.com/igridproject/node-bigstream/wiki)
 * [BigStream On Docker](https://github.com/igridproject/bigstream-docker)
 * [RBigStream](https://github.com/igridproject/Rbigstream)
-
-## Tools & Utility
-* BigStream Console :: [Download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
-* PostMan :: https://www.getpostman.com/apps
-* Virtual Box :: https://www.virtualbox.org/wiki/Downloads
-
-## Resource URL
-* Access Control Guide :: [Read](https://docs.google.com/document/d/1beymfq19WWlyINL2KG4eVyihDY5oxocC0aN4PYdPxXk/edit?usp=sharing)
-* DashBoard :: http://freeboard.igridproject.info
-* Line Notify :: https://notify-bot.line.me/th/
-* Open Weather API :: https://openweathermap.org
-* TMD Radar :: http://weather.tmd.go.th
